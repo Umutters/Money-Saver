@@ -27,9 +27,9 @@ Uygulama sayesinde finansal hareketlerinizi kayıt altına alabilir, mevcut baki
 
 ## Ekran Görüntüleri
 
-<img width="400" height="400" alt="WhatsApp Image 2026-05-21 at 23 13 01" src="https://github.com/user-attachments/assets/7ee4f429-06e1-46ab-b6e2-3ba2e7a5d0d5" />
-<img width="400" height="400" alt="WhatsApp Image 2026-05-21 at 23 13 02 (1)" src="https://github.com/user-attachments/assets/58ad4037-31bd-432b-aaa5-34cbbb447004" />
-<img width="400" height="400" alt="WhatsApp Image 2026-05-21 at 23 13 02" src="https://github.com/user-attachments/assets/48da7076-880f-4da5-83e0-6f01326a66b9" />
+<img width="400" height="1000" alt="WhatsApp Image 2026-05-21 at 23 13 01" src="https://github.com/user-attachments/assets/7ee4f429-06e1-46ab-b6e2-3ba2e7a5d0d5" />
+<img width="400" height="1000" alt="WhatsApp Image 2026-05-21 at 23 13 02 (1)" src="https://github.com/user-attachments/assets/58ad4037-31bd-432b-aaa5-34cbbb447004" />
+<img width="400" height="1000" alt="WhatsApp Image 2026-05-21 at 23 13 02" src="https://github.com/user-attachments/assets/48da7076-880f-4da5-83e0-6f01326a66b9" />
 
 
 
